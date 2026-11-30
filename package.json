@@ -1,6 +1,6 @@
 {
   "name": "@ngbracket/router-a11y",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Moves keyboard focus to the new page after an Angular route change, announces the page title when focus stays put, and gives each page its own title.",
   "license": "MIT",
   "author": "Duncan Faulkner",
@@ -10,7 +10,7 @@
   "homepage": "https://ngbracket.com/tools/router-a11y",
   "repository": {
     "type": "git",
-    "url": "https://github.com/ngbracket/router-a11y"
+    "url": "git+https://github.com/ngbracket/router-a11y.git"
   },
   "bugs": {
     "url": "https://github.com/ngbracket/router-a11y/issues"

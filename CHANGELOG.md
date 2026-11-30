@@ -3,6 +3,15 @@
 All notable changes to `@ngbracket/router-a11y` are documented here.
 This project adheres to [Semantic Versioning](https://semver.org/).
 
+## 1.0.1
+
+First release published from CI with npm trusted publishing. No code changes.
+
+### Changed
+
+- `repository.url` in `package.json` is now
+  `git+https://github.com/ngbracket/router-a11y.git`, the form npm expects.
+
 ## 1.0.0
 
 First release.
